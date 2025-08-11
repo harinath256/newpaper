@@ -1,0 +1,74 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  height: 100vh;
+  background: url(https://wallpapers.com/images/featured/spiderman-background-oycfyb1ksermw921.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.container {
+  padding: 50px;
+  border-radius: 40px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+  width: 400px;
+  animation: slideIn 1s ease-out;
+}
+.login-form h1 {
+  text-align: center;
+  font-size: 50px;
+  margin-bottom: 30px;
+  color: #110243;
+}
+
+.input-group {
+  position: relative;
+  margin-bottom: 30px;
+}
+
+input {
+  width: 300px;
+  padding: 10px 10px 10px 0;
+  border-radius: 1px solid white;
+  border-bottom: 2px solid #ccc;
+  font-size: 16px;
+  outline: none;
+  transition: all 0.3s;
+}
+
+label {
+  position: absolute;
+  top: 10px;
+  left: 0;
+  color: #320a63;
+  pointer-events: none;
+  transition: 0.3s ease;
+}
+
+input {
+  margin-top: 50px;
+  font-size: 20px;
+  color: #0d0e0e;
+}
+
+input:focus {
+  border-bottom: 2px solid #74ebd5;
+}
+
+button {
+  width: 100px;
+  padding: 10px;
+  background: #0b0c0c;
+  border: none;
+  color: #fff;
+  font-size: 16px;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
